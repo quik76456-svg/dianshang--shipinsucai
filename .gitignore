@@ -1,0 +1,8 @@
+.env.local
+.env
+.env.*
+!.env.example
+.chanjing-acceptance*
+__pycache__/
+*.py[cod]
+.venv/
